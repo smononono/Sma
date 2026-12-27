@@ -51,19 +51,90 @@
           </p>
         </div>
 
-        <div class="hero-art" aria-label="Illustration representing Mr Neko">
-          <div class="art-grid"></div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="portrait">
-            <div class="portrait-sun"></div>
-            <div class="portrait-head"></div>
-            <div class="portrait-body"></div>
-            <div class="portrait-hand"></div>
-          </div>
+        <div class="hero-art" role="img" aria-label="A cute anime-inspired winter boy beside a red sports car">
+          <svg class="holiday-scene" viewBox="0 0 640 530" aria-hidden="true">
+            <defs>
+              <linearGradient id="carPaint" x1="0" y1="0" x2="0.9" y2="1">
+                <stop offset="0" stop-color="#ef6570" />
+                <stop offset="0.48" stop-color="#b82f43" />
+                <stop offset="1" stop-color="#741e31" />
+              </linearGradient>
+              <linearGradient id="carGlass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d8f4f3" />
+                <stop offset="1" stop-color="#5f9caa" />
+              </linearGradient>
+              <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fffdf8" />
+                <stop offset="1" stop-color="#cadfe1" />
+              </linearGradient>
+              <filter id="headlightGlow" x="-100%" y="-100%" width="300%" height="300%">
+                <feGaussianBlur stdDeviation="9" />
+              </filter>
+            </defs>
+
+            <circle cx="510" cy="104" r="43" fill="#f7e6b8" opacity=".92" />
+            <path d="M510 45v-14m0 146v-14m59-59h14m-146 0h14m101-42 10-10m-103 103 10-10m83 0 10 10m-103-103 10 10" stroke="#f7e6b8" stroke-width="3" stroke-linecap="round" opacity=".72" />
+            <path d="M38 83c94 36 167-28 262 8s174 20 301-17" fill="none" stroke="#d4af63" stroke-width="2" opacity=".65" />
+            <g class="holiday-lights">
+              <circle cx="79" cy="93" r="6" fill="#ef6570" />
+              <circle cx="131" cy="101" r="6" fill="#f7e6b8" />
+              <circle cx="184" cy="99" r="6" fill="#79d6ce" />
+              <circle cx="239" cy="95" r="6" fill="#ef6570" />
+              <circle cx="294" cy="100" r="6" fill="#f7e6b8" />
+              <circle cx="351" cy="106" r="6" fill="#79d6ce" />
+              <circle cx="412" cy="106" r="6" fill="#ef6570" />
+              <circle cx="470" cy="96" r="6" fill="#f7e6b8" />
+            </g>
+            <g fill="#fffdf8" opacity=".8">
+              <circle cx="97" cy="157" r="3" /><circle cx="228" cy="125" r="2.5" />
+              <circle cx="459" cy="196" r="3" /><circle cx="579" cy="226" r="2.5" />
+              <circle cx="151" cy="245" r="2.5" /><circle cx="533" cy="284" r="3" />
+              <circle cx="80" cy="317" r="2.5" /><circle cx="386" cy="171" r="2" />
+            </g>
+
+            <ellipse cx="349" cy="421" rx="116" ry="112" fill="#d4af63" opacity=".22" />
+            <path d="M270 404c-2-57 8-96 30-123 19-23 44-34 74-34s55 11 74 34c22 27 31 66 29 123l-25 26H294z" fill="url(#jacket)" stroke="#174334" stroke-width="5" stroke-linejoin="round" />
+            <path d="M333 280h82v51c-11 17-24 26-41 26s-30-9-41-26z" fill="#e9b6a0" />
+            <path d="M315 318c14 18 33 27 59 27 26 0 47-9 63-27l-2 34c-17 18-38 27-62 27s-45-9-61-27z" fill="#a8323e" stroke="#174334" stroke-width="4" />
+            <path d="M367 347l-14 58 31 12-3-70" fill="#f7e6b8" />
+            <path d="M322 391l-23 22m130-22 21 22" stroke="#fffdf8" stroke-width="8" stroke-linecap="round" />
+
+            <path d="M320 164c7-45 38-71 78-71 45 0 75 31 76 82l-8 66c-5 42-31 66-69 66s-64-24-69-66z" fill="#f4cfb7" stroke="#174334" stroke-width="5" />
+            <path d="M309 184l-14-28 28 8-5-34 34 16 6-41 24 27 19-38 17 35 35-25-5 40 37-8-20 34 18 19-34 3-10 15-9-28-24 25-5-34-23 26-11-33-28 23-4-29-24 14z" fill="#73cde1" stroke="#174334" stroke-width="5" stroke-linejoin="round" />
+            <path d="M327 205c10-10 23-10 34 0m43 0c10-10 23-10 34 0" fill="none" stroke="#174334" stroke-width="5" stroke-linecap="round" />
+            <ellipse cx="344" cy="225" rx="8" ry="13" fill="#3387ac" />
+            <ellipse cx="421" cy="225" rx="8" ry="13" fill="#3387ac" />
+            <circle cx="346" cy="221" r="3" fill="#fffdf8" />
+            <circle cx="423" cy="221" r="3" fill="#fffdf8" />
+            <path d="M373 243q8 6 16 0" fill="none" stroke="#a85f61" stroke-width="3" stroke-linecap="round" />
+            <ellipse cx="327" cy="243" rx="10" ry="5" fill="#e8918e" opacity=".65" />
+            <ellipse cx="439" cy="243" rx="10" ry="5" fill="#e8918e" opacity=".65" />
+
+            <path d="M317 145q8-32 47-44 48-15 78 14l-3 20q-39-18-80-1-23 9-42 25z" fill="#a8323e" stroke="#174334" stroke-width="5" stroke-linejoin="round" />
+            <path d="M314 149q58-28 127-5l-6 15q-63-20-116 7z" fill="#fffdf8" stroke="#174334" stroke-width="4" stroke-linejoin="round" />
+            <circle cx="444" cy="118" r="12" fill="#fffdf8" stroke="#174334" stroke-width="4" />
+
+            <path d="M30 426h580" stroke="#fffdf8" stroke-width="5" opacity=".65" />
+            <path d="M90 470h73m58 0h55m58 0h64m51 0h70" stroke="#f7e6b8" stroke-width="4" stroke-linecap="round" opacity=".78" />
+            <ellipse cx="327" cy="453" rx="265" ry="23" fill="#071c20" opacity=".52" />
+            <path d="M53 410l25-24 90-16 54-51q16-15 40-15h94q25 0 45 23l38 42 81 17q38 8 52 30l8 22q-7 18-34 21H91q-32-2-38-21z" fill="url(#carPaint)" stroke="#081d21" stroke-width="7" stroke-linejoin="round" />
+            <path d="M221 360l22-36q8-12 25-12h91q17 0 30 16l27 32z" fill="url(#carGlass)" stroke="#174334" stroke-width="6" stroke-linejoin="round" />
+            <path d="M311 316v45m-69 0h144" stroke="#174334" stroke-width="5" />
+            <path d="M98 389l81-16m251 19 74 16" fill="none" stroke="#f7e6b8" stroke-width="5" stroke-linecap="round" opacity=".85" />
+            <path d="M183 404h198" stroke="#f7e6b8" stroke-width="5" stroke-linecap="round" opacity=".76" />
+            <path d="M495 400l42 10 12 12-54-2z" fill="#fff6c8" />
+            <path d="M498 402l42 12" stroke="#fffdf8" stroke-width="16" stroke-linecap="round" opacity=".55" filter="url(#headlightGlow)" />
+            <path d="M63 418l31-7 2 17H65z" fill="#f7e6b8" />
+            <path d="M117 447a42 42 0 1 0 84 0 42 42 0 0 0-84 0m263 0a42 42 0 1 0 84 0 42 42 0 0 0-84 0" fill="#13252a" stroke="#07171b" stroke-width="7" />
+            <circle cx="159" cy="447" r="22" fill="#d4af63" stroke="#fffdf8" stroke-width="5" />
+            <circle cx="422" cy="447" r="22" fill="#d4af63" stroke="#fffdf8" stroke-width="5" />
+            <circle cx="159" cy="447" r="7" fill="#174334" />
+            <circle cx="422" cy="447" r="7" fill="#174334" />
+            <path d="M89 431h448" stroke="#f7e6b8" stroke-width="3" opacity=".7" />
+          </svg>
           <div class="art-caption">
             <span>Mr Neko</span>
-            <strong>live and create</strong>
+            <strong>winter ride · holiday vibes</strong>
           </div>
         </div>
       </section>
