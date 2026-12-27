@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4efe7" />
+    <link rel="canonical" href="https://mr.neko.com/" />
+    <title>Mr Neko - Creator and Live Streamer</title>
+    <meta
+      name="description"
+      content="Meet Mr Neko, a Kick live streamer, editor, YouTuber, and badminton fan from Gujarat."
+    />
+    <meta property="og:title" content="Mr Neko - Creator and Live Streamer" />
+    <meta
+      property="og:description"
+      content="Meet Mr Neko, a Kick live streamer, editor, YouTuber, and badminton fan from Gujarat."
+    />
+    <meta property="og:url" content="https://mr.neko.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Open Circle home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>open circle</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Community fundraiser
+          </div>
+          <h1>Meet Mr Neko.</h1>
+          <p class="lede">
+            A Kick live streamer, YouTuber, and editor with a love for
+            badminton and making new friends.
+          </p>
+        </div>
+
+        <div class="hero-art" aria-label="Illustration representing Mr Neko">
+          <div class="art-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait">
+            <div class="portrait-sun"></div>
+            <div class="portrait-head"></div>
+            <div class="portrait-body"></div>
+            <div class="portrait-hand"></div>
+          </div>
+          <div class="art-caption">
+            <span>Mr Neko</span>
+            <strong>live and create</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="campaign" id="campaign">
+        <article class="story">
+          <div class="section-heading">
+            <span class="step">01</span>
+            <h2>The story</h2>
+          </div>
+
+          <p class="story-lead">
+            Hi, I'm <strong>Mr Neko</strong>.
+          </p>
+          <p>
+            I am a live streamer on Kick, where you can watch me go live and
+            share my moments with the community. I am also a YouTuber and love
+            editing videos, adding my own style to everything I create.
+          </p>
+          <p>
+            In my free time, I enjoy badminton and meeting new people. I always
+            welcome anyone who would like to be my friend. I live in Gujarat
+            and hope to build a friendly, positive community together.
+          </p>
+
+          <div class="impact-card">
+            <span class="impact-icon" aria-hidden="true">✦</span>
+            <div>
+              <strong>Supporting my creator journey</strong>
+              <p>Every contribution helps me create and share more content.</p>
+            </div>
+          </div>
+        </article>
+
+        <aside class="donation-card" aria-label="Donate to the fundraiser">
+          <div class="campaign-hosted">
+            <div
+              class="fundraising-progress"
+              id="fundraisingProgress"
+              role="progressbar"
+              aria-label="Fundraising progress toward $1,000"
+              aria-valuemin="0"
+              aria-valuemax="1000"
+              aria-valuenow="0"
+              aria-valuetext="$0.00 raised of $1,000.00 USD"
+            >
+              <svg class="progress-ring" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="progress-ring-track" cx="60" cy="60" r="48"></circle>
+                <circle class="progress-ring-value" id="progressRing" cx="60" cy="60" r="48"></circle>
+              </svg>
+              <div class="progress-center">
+                <strong id="raisedAmount">$0.00</strong>
+                <span>raised</span>
+              </div>
+            </div>
+            <div class="goal-summary">
+              <span class="goal-label">Fundraising goal</span>
+              <strong>$1,000.00 <small>USD</small></strong>
+              <span class="goal-raised"><span id="goalRaisedAmount">$0.00</span> raised</span>
+            </div>
+          </div>
+
+          <button class="donate-button" type="button" id="donateButton">
+            Make a donation
+            <span aria-hidden="true">↗</span>
+          </button>
+          <button class="share-button" type="button" id="shareButton">
+            Share fundraiser
+          </button>
+        </aside>
+      </section>
+    </main>
+
+    <dialog class="donation-dialog" id="donationDialog" aria-labelledby="amountTitle">
+      <form id="donationForm">
+        <button class="dialog-close" type="button" id="dialogClose" aria-label="Close donation form">×</button>
+        <section class="checkout-step" id="amountStep">
+          <span class="dialog-eyebrow">Make a contribution · Step 1 of 2</span>
+          <h2 id="amountTitle">Choose an amount</h2>
+          <div class="amount-options" aria-label="Donation amounts">
+            <button type="button" data-amount="10">$10</button>
+            <button type="button" data-amount="25">$25</button>
+            <button type="button" data-amount="50">$50</button>
+            <button type="button" data-amount="100">$100</button>
+          </div>
+          <label for="customAmount">Custom amount (USD)</label>
+          <div class="custom-amount">
+            <span>$</span>
+            <input
+              id="customAmount"
+              name="amount"
+              type="number"
+              min="1"
+              max="1000"
+              step="1"
+              placeholder="0"
+              required
+            />
+          </div>
+          <p class="checkout-note">Choose an amount to see available ways to contribute.</p>
+          <button class="confirm-donation" type="submit">Continue <span aria-hidden="true">→</span></button>
+        </section>
+
+        <section class="checkout-step payment-step" id="paymentStep" hidden>
+          <span class="dialog-eyebrow">Payment options · Step 2 of 2</span>
+          <h2 id="paymentTitle" tabindex="-1">Choose how to give</h2>
+          <p class="payment-summary">Donation amount <strong id="checkoutAmount">$0</strong></p>
+          <div class="payment-options" role="group" aria-label="Payment methods">
+            <div class="payment-option selected">
+              <span class="payment-icon" aria-hidden="true">₮</span>
+              <span><strong>Tether account</strong><small>Account supplied · verify support in app</small></span>
+              <span class="payment-check" aria-hidden="true">✓</span>
+            </div>
+            <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">↗</span>
+              <span><strong>UPI</strong><small>Not connected yet</small></span>
+              <span class="method-status">Setup needed</span>
+            </div>
+            <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">▰</span>
+              <span><strong>Credit or debit card</strong><small>Not connected yet</small></span>
+              <span class="method-status">Setup needed</span>
+            </div>
+            <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">P</span>
+              <span><strong>PayPal</strong><small>Not connected yet</small></span>
+              <span class="method-status">Setup needed</span>
+            </div>
+            <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">◉</span>
+              <span><strong>Apple Pay / Google Pay</strong><small>Not connected yet</small></span>
+              <span class="method-status">Setup needed</span>
+            </div>
+            <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">⇄</span>
+              <span><strong>Bank transfer</strong><small>Not connected yet</small></span>
+              <span class="method-status">Setup needed</span>
+            </div>
+            <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">•••</span>
+              <span><strong>Other local payment methods</strong><small>Not connected yet</small></span>
+              <span class="method-status">Setup needed</span>
+            </div>
+          </div>
+          <div class="tether-destination">
+            <span class="destination-label">Here&apos;s my wallet info for you to send funds!</span>
+            <strong id="tetherAccount" data-username="oninekoxxbel1@tether.me">Username: oninekoxxbel1@tether.me</strong>
+            <button type="button" class="copy-account" id="copyAccount">Copy username</button>
+          </div>
+          <p class="payment-note">Use this account in the Tether app if it supports email-based transfers, and verify the recipient before sending. This website cannot confirm transfers or update a live total. Never share your wallet recovery phrase or private keys.</p>
+          <p class="contact-note">If you want to learn more or contact me: <a href="mailto:oni.nekoxxbel@gmail.com">oni.nekoxxbel@gmail.com</a></p>
+          <button class="back-button" type="button" id="backToAmount">← Change amount</button>
+        </section>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
