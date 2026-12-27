@@ -41,13 +41,15 @@ body::before {
     radial-gradient(circle, rgba(255, 255, 255, 0.98) 2px, transparent 2.8px),
     radial-gradient(circle, rgba(255, 255, 255, 0.82) 1.2px, transparent 2px),
     radial-gradient(circle, rgba(255, 255, 255, 0.92) 2.8px, transparent 3.5px),
-    radial-gradient(circle, rgba(220, 238, 255, 0.78) 1.4px, transparent 2px);
-  background-position: 0 0, 38px 24px, 76px 55px, 22px 91px;
-  background-size: 128px 156px, 184px 218px, 92px 112px, 240px 198px;
+    radial-gradient(circle, rgba(220, 238, 255, 0.78) 1.4px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.88) 1.7px, transparent 2.4px),
+    radial-gradient(circle, rgba(206, 229, 255, 0.76) 2.2px, transparent 3px);
+  background-position: 0 0, 38px 24px, 76px 55px, 22px 91px, 43px 18px, 7px 65px;
+  background-size: 96px 118px, 132px 164px, 74px 91px, 176px 158px, 58px 70px, 108px 124px;
   content: "";
-  opacity: 0.62;
+  opacity: 0.72;
   pointer-events: none;
-  animation: snowfall 24s linear infinite;
+  animation: snowfall 19s linear infinite;
 }
 
 @keyframes snowfall {
@@ -56,7 +58,9 @@ body::before {
       24px 100vh,
       4px calc(100vh + 24px),
       92px calc(100vh + 55px),
-      52px calc(100vh + 91px);
+      52px calc(100vh + 91px),
+      81px calc(100vh + 18px),
+      33px calc(100vh + 65px);
   }
 }
 
