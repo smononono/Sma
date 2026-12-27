@@ -17,7 +17,7 @@ const fundraisingProgress = document.querySelector("#fundraisingProgress");
 const progressRing = document.querySelector("#progressRing");
 const raisedAmount = document.querySelector("#raisedAmount");
 const goalRaisedAmount = document.querySelector("#goalRaisedAmount");
-const websiteUrl = "https://mr.neko.com/";
+const websiteUrl = "https://smononono.github.io/Sma/";
 const fundraisingGoal = 1000;
 const totalRaised = 0;
 
