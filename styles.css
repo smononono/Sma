@@ -68,17 +68,36 @@ body::before {
   position: fixed;
   z-index: 30;
   inset: 0;
-  border: 10px solid transparent;
-  border-bottom: 0;
-  border-image: repeating-linear-gradient(
+  pointer-events: none;
+}
+
+.frame-scarf {
+  position: absolute;
+  background: repeating-linear-gradient(
     135deg,
     #a8323e 0 7px,
     #fff5e6 7px 12px,
     #174334 12px 20px,
     #f4dba2 20px 25px
-  ) 12;
-  pointer-events: none;
+  );
 }
+
+.frame-scarf-top {
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 12px;
+}
+
+.frame-scarf-left,
+.frame-scarf-right {
+  top: 12px;
+  bottom: 0;
+  width: 12px;
+}
+
+.frame-scarf-left { left: 0; }
+.frame-scarf-right { right: 0; }
 
 .frame-lights {
   position: absolute;
@@ -1013,7 +1032,13 @@ a:focus-visible {
 }
 
 @media (max-width: 700px) {
-  .holiday-frame { border-width: 8px 8px 0; }
+  .frame-scarf-top { height: 8px; }
+
+  .frame-scarf-left,
+  .frame-scarf-right {
+    top: 8px;
+    width: 8px;
+  }
 
   .holiday-bells {
     width: 66px;
