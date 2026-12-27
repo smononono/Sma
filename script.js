@@ -12,7 +12,7 @@ const checkoutAmount = document.querySelector("#checkoutAmount");
 const backToAmount = document.querySelector("#backToAmount");
 const paymentTitle = document.querySelector("#paymentTitle");
 const copyAccount = document.querySelector("#copyAccount");
-const tetherAccount = document.querySelector("#tetherAccount");
+const paymentDestination = document.querySelector("#paymentDestination");
 const fundraisingProgress = document.querySelector("#fundraisingProgress");
 const progressRing = document.querySelector("#progressRing");
 const raisedAmount = document.querySelector("#raisedAmount");
@@ -139,10 +139,10 @@ donationForm.addEventListener("submit", (event) => {
 
 copyAccount.addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText(tetherAccount.dataset.username);
-    showToast("Tether username copied");
+    await navigator.clipboard.writeText(paymentDestination.dataset.value);
+    showToast("UPI number copied");
   } catch {
-    showToast("Copy unavailable. Select the username and copy it.");
+    showToast("Copy unavailable. Select the UPI number and copy it.");
   }
 });
 

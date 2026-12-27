@@ -172,15 +172,15 @@
           <h2 id="paymentTitle" tabindex="-1">Choose how to give</h2>
           <p class="payment-summary">Donation amount <strong id="checkoutAmount">$0</strong></p>
           <div class="payment-options" role="group" aria-label="Payment methods">
-            <div class="payment-option selected">
-              <span class="payment-icon" aria-hidden="true">₮</span>
-              <span><strong>Tether account</strong><small>Account supplied · verify support in app</small></span>
-              <span class="payment-check" aria-hidden="true">✓</span>
-            </div>
             <div class="payment-option unavailable" aria-disabled="true">
+              <span class="payment-icon" aria-hidden="true">₮</span>
+              <span><strong>Tether account</strong><small>Not selected</small></span>
+              <span class="method-status">Not in use</span>
+            </div>
+            <div class="payment-option selected">
               <span class="payment-icon" aria-hidden="true">↗</span>
-              <span><strong>UPI</strong><small>Not connected yet</small></span>
-              <span class="method-status">Setup needed</span>
+              <span><strong>UPI</strong><small>Verify the number in your UPI app</small></span>
+              <span class="payment-check" aria-hidden="true">✓</span>
             </div>
             <div class="payment-option unavailable" aria-disabled="true">
               <span class="payment-icon" aria-hidden="true">▰</span>
@@ -209,11 +209,11 @@
             </div>
           </div>
           <div class="tether-destination">
-            <span class="destination-label">Here&apos;s my wallet info for you to send funds!</span>
-            <strong id="tetherAccount" data-username="oninekoxxbel1@tether.me">Username: oninekoxxbel1@tether.me</strong>
-            <button type="button" class="copy-account" id="copyAccount">Copy username</button>
+            <span class="destination-label">UPI mobile number</span>
+            <strong id="paymentDestination" data-value="8218492649">8218492649</strong>
+            <button type="button" class="copy-account" id="copyAccount">Copy UPI number</button>
           </div>
-          <p class="payment-note">Use this account in the Tether app if it supports email-based transfers, and verify the recipient before sending. This website cannot confirm transfers or update a live total. Never share your wallet recovery phrase or private keys.</p>
+          <p class="payment-note">Enter this number in your UPI app and verify the recipient name before sending. This website cannot confirm transfers or update a live total.</p>
           <p class="contact-note">If you want to learn more or contact me: <a href="mailto:oni.nekoxxbel@gmail.com">oni.nekoxxbel@gmail.com</a></p>
           <button class="back-button" type="button" id="backToAmount">← Change amount</button>
         </section>
