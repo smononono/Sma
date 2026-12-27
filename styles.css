@@ -35,24 +35,102 @@ body {
 
 body::before {
   position: fixed;
-  z-index: 0;
+  z-index: 8;
   inset: 0;
   background-image:
-    radial-gradient(circle, rgba(255, 255, 255, 0.9) 1.4px, transparent 2px),
-    radial-gradient(circle, rgba(212, 175, 99, 0.72) 1px, transparent 2px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.66) 1px, transparent 2px);
-  background-position: 0 0, 38px 24px, 76px 55px;
-  background-size: 128px 156px, 184px 218px, 92px 112px;
+    radial-gradient(circle, rgba(255, 255, 255, 0.98) 2px, transparent 2.8px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.82) 1.2px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.92) 2.8px, transparent 3.5px),
+    radial-gradient(circle, rgba(220, 238, 255, 0.78) 1.4px, transparent 2px);
+  background-position: 0 0, 38px 24px, 76px 55px, 22px 91px;
+  background-size: 128px 156px, 184px 218px, 92px 112px, 240px 198px;
   content: "";
-  opacity: 0.48;
+  opacity: 0.62;
   pointer-events: none;
-  animation: snowfall 34s linear infinite;
+  animation: snowfall 24s linear infinite;
 }
 
 @keyframes snowfall {
   to {
-    background-position: 24px 100vh, 4px calc(100vh + 24px), 92px calc(100vh + 55px);
+    background-position:
+      24px 100vh,
+      4px calc(100vh + 24px),
+      92px calc(100vh + 55px),
+      52px calc(100vh + 91px);
   }
+}
+
+.holiday-frame {
+  position: fixed;
+  z-index: 30;
+  inset: 0;
+  border: 10px solid transparent;
+  border-image: repeating-linear-gradient(
+    135deg,
+    #a8323e 0 7px,
+    #fff5e6 7px 12px,
+    #174334 12px 20px,
+    #f4dba2 20px 25px
+  ) 12;
+  pointer-events: none;
+}
+
+.frame-lights {
+  position: absolute;
+  background-image:
+    radial-gradient(circle, #ff4055 0 3px, transparent 3.8px),
+    radial-gradient(circle, #4aa8ff 0 3px, transparent 3.8px);
+  background-repeat: repeat;
+  animation: twinkle-lights 1.8s ease-in-out infinite alternate;
+}
+
+.frame-lights-top,
+.frame-lights-bottom {
+  right: 8px;
+  left: 8px;
+  height: 8px;
+  background-size: 48px 8px;
+  background-position: 0 0, 24px 0;
+}
+
+.frame-lights-top { top: 1px; }
+.frame-lights-bottom { bottom: 1px; animation-delay: -0.7s; }
+
+.frame-lights-left,
+.frame-lights-right {
+  top: 62px;
+  bottom: 8px;
+  width: 8px;
+  background-size: 8px 48px;
+  background-position: 0 0, 0 24px;
+}
+
+.frame-lights-left { left: 1px; animation-delay: -1.2s; }
+.frame-lights-right { right: 1px; animation-delay: -0.3s; }
+
+@keyframes twinkle-lights {
+  from { opacity: 0.62; }
+  to {
+    opacity: 1;
+    filter: drop-shadow(0 0 5px #7fc8ff);
+  }
+}
+
+.holiday-bells {
+  position: absolute;
+  top: 1px;
+  left: 50%;
+  width: 82px;
+  height: 50px;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 2px 2px rgba(12, 39, 29, 0.32));
+  transform-origin: 50% 0;
+  animation: bell-sway 3.2s ease-in-out infinite;
+}
+
+@keyframes bell-sway {
+  0%, 100% { transform: translateX(-50%) rotate(-2deg); }
+  50% { transform: translateX(-50%) rotate(2deg); }
 }
 
 .topbar {
@@ -932,6 +1010,13 @@ a:focus-visible {
 }
 
 @media (max-width: 700px) {
+  .holiday-frame { border-width: 8px; }
+
+  .holiday-bells {
+    width: 66px;
+    height: 41px;
+  }
+
   .topbar {
     height: 70px;
     padding: 0 20px;
@@ -1006,5 +1091,9 @@ a:focus-visible {
 
   body::before {
     opacity: 0.22;
+  }
+
+  .frame-lights {
+    opacity: 0.8;
   }
 }
