@@ -69,6 +69,7 @@ body::before {
   z-index: 30;
   inset: 0;
   border: 10px solid transparent;
+  border-bottom: 0;
   border-image: repeating-linear-gradient(
     135deg,
     #a8323e 0 7px,
@@ -88,8 +89,7 @@ body::before {
   animation: twinkle-lights 1.8s ease-in-out infinite alternate;
 }
 
-.frame-lights-top,
-.frame-lights-bottom {
+.frame-lights-top {
   right: 8px;
   left: 8px;
   height: 8px;
@@ -98,12 +98,11 @@ body::before {
 }
 
 .frame-lights-top { top: 1px; }
-.frame-lights-bottom { bottom: 1px; animation-delay: -0.7s; }
 
 .frame-lights-left,
 .frame-lights-right {
   top: 62px;
-  bottom: 8px;
+  bottom: 0;
   width: 8px;
   background-size: 8px 48px;
   background-position: 0 0, 0 24px;
@@ -1014,7 +1013,7 @@ a:focus-visible {
 }
 
 @media (max-width: 700px) {
-  .holiday-frame { border-width: 8px; }
+  .holiday-frame { border-width: 8px 8px 0; }
 
   .holiday-bells {
     width: 66px;
